@@ -250,6 +250,25 @@
     "Le guide complet détaille les prix des vols selon la saison."
    ],
    "tip": "Tous les prix sont indicatifs."
+  },
+  {
+   "type": "card",
+   "color": "#d35400",
+   "title": "Réserver tes vacances",
+   "sub": "Thaï Malin Résa",
+   "img": "baie-bateaux",
+   "checks": [
+    "Vols, hôtels et activités : compare les offres du moment au même endroit.",
+    "Vérifie tes dates et la proposition choisie avant de réserver.",
+    "Liens partenaires : Thaï Malin peut toucher une commission, sans coût en plus pour toi."
+   ],
+   "links": [
+    {
+     "t": "🧳 Ouvrir Thaï Malin Résa",
+     "u": "https://thaimalin-guides-prives.hidden-forest-5a66.workers.dev/resa/?utm_source=apercu-sur-mesure"
+    }
+   ],
+   "n": 7
   }
  ],
  "outro": "Touche chaque carte pour la lire. La page suivante montre un exemple d'étape.",

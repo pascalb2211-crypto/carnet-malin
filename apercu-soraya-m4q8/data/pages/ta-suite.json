@@ -1,0 +1,140 @@
+{
+ "id": "ta-suite",
+ "title": "Et maintenant ?",
+ "subtitle": "Ton guide complet",
+ "lead": "Parle-moi de ton voyage pour que je l'ajuste",
+ "cover": "preparation-passeport",
+ "blocks": [
+  {
+   "type": "card",
+   "n": 1,
+   "color": "#e91e8c",
+   "title": "Ton guide complet",
+   "sub": "préparé selon tes réponses",
+   "img": "hebergement-piscine",
+   "checks": [
+    "Une page détaillée pour chacune des étapes de la proposition que tu choisis : à voir, où dormir, où manger, se déplacer, budget.",
+    "Les hôtels sélectionnés avec les boutons Booking, Agoda et Trip.com pour comparer les offres du moment.",
+    "Ton calendrier daté, adapté à tes vraies dates et à ton vol retour.",
+    "Les formalités, la météo en direct, les prix des vols et les numéros utiles.",
+    "Utilisable sur ton téléphone, même hors connexion.",
+    "Un ajustement du circuit est inclus, sans supplément, avant ton guide complet."
+   ],
+   "tip": "Mes formules sur mesure sont à 39 €, 79 € ou dès 129 € selon le voyage. Je te confirme celle qui te correspond après tes réponses, et rien n'est à payer pour cet aperçu."
+  },
+  {
+   "type": "card",
+   "n": 2,
+   "color": "#25a244",
+   "title": "Une question ?",
+   "sub": "écris-moi directement",
+   "img": "preparation-passeport",
+   "checks": [
+    "Écris-moi par e-mail ou sur WhatsApp : je réponds en général sous 24 h en semaine.",
+    "Pour me retrouver facilement, enregistre le numéro +262 692 36 83 67 dans tes contacts sous le nom « Thaï Malin »."
+   ],
+   "links": [
+    {
+     "t": "💬 WhatsApp",
+     "u": "https://wa.me/262692368367?text=Bonjour%2C%20j%27ai%20une%20question%20sur%20ma%20proposition%20de%20voyage%20Tha%C3%AF%20Malin."
+    },
+    {
+     "t": "✉️ sawasdee@thaimalin.fr",
+     "u": "mailto:sawasdee@thaimalin.fr"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "n": 3,
+   "color": "#00a67e",
+   "title": "Parle-moi de ton voyage",
+   "sub": "pour affiner la proposition",
+   "img": "preparation-passeport",
+   "endpoint": "https://formspree.io/f/xeeylnzw",
+   "btn": "Envoyer",
+   "ok": "Merci ! Je reviens vers toi très vite par e-mail.",
+   "hidden": {
+    "ref": "soraya-10j",
+    "_subject": "Aperçu sur mesure : réponse du voyageur"
+   },
+   "fields": [
+    {
+     "k": "email",
+     "label": "Ton e-mail",
+     "t": "email",
+     "req": true,
+     "ph": "toi@exemple.fr"
+    },
+    {
+     "k": "ville_depart",
+     "label": "Ville de départ",
+     "ph": "Ta ville de départ"
+    },
+    {
+     "k": "date_depart",
+     "label": "Date de départ de ton vol",
+     "t": "date"
+    },
+    {
+     "k": "date_retour",
+     "label": "Date de ton vol retour",
+     "t": "date"
+    },
+    {
+     "k": "vols_reserves",
+     "label": "Tes vols sont-ils déjà réservés ?",
+     "t": "select",
+     "opts": [
+      "Je ne sais pas encore",
+      "Oui, déjà réservés",
+      "Non, pas encore"
+     ]
+    },
+    {
+     "k": "souplesse",
+     "label": "Tes dates sont-elles flexibles ?",
+     "t": "select",
+     "opts": [
+      "Un peu",
+      "Non, elles sont fixes",
+      "Oui, très flexibles"
+     ]
+    },
+    {
+     "k": "proposition",
+     "label": "Quelle proposition te plaît ?",
+     "t": "select",
+     "opts": [
+      "Proposition 1 : montagne et plages",
+      "Proposition 2 : montagne et jungle",
+      "Je veux ajuster ou mélanger les deux"
+     ]
+    },
+    {
+     "k": "decision",
+     "label": "Et maintenant ?",
+     "t": "select",
+     "opts": [
+      "J'aimerais recevoir le tarif du guide complet",
+      "Je veux d'abord ajuster la proposition"
+     ]
+    },
+    {
+     "k": "envies",
+     "label": "Tes envies, l'âge des voyageurs, ton budget",
+     "t": "textarea",
+     "ph": "Ce que chacun aimerait faire"
+    },
+    {
+     "k": "message",
+     "label": "Un message (facultatif)",
+     "t": "textarea",
+     "ph": "Ce que tu aimerais changer ou ajouter"
+    }
+   ]
+  }
+ ],
+ "outro": "Tu peux aussi répondre directement à mon e-mail ou m'écrire sur WhatsApp.",
+ "num": 3
+}

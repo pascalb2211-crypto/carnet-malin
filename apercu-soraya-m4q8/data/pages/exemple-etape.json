@@ -1,0 +1,39 @@
+{
+ "id": "exemple-etape",
+ "title": "Exemple d'étape : Chiang Mai",
+ "subtitle": "Un avant-goût du guide complet",
+ "lead": "Ce que tu trouveras pour chaque étape",
+ "cover": "temple-jour",
+ "blocks": [
+  {
+   "type": "card",
+   "n": 1,
+   "color": "#e91e8c",
+   "title": "Où te poser",
+   "sub": "les quartiers à connaître",
+   "img": "temple-jour",
+   "checks": [
+    "Vieille Ville (Old City) : Cœur historique entouré de remparts et de douves, dizaines de temples bouddhistes.",
+    "Nimman (Nimmanhaemin) : Quartier branché prisé des digital nomades, cafés de spécialité et boutiques design.",
+    "Night Bazaar (Chang Klan) : Marché nocturne permanent et rue commerçante animée, artisanat et souvenirs.",
+    "Riverside (bord de la rivière Ping) : Bars et restaurants en bord de rivière, ambiance décontractée en soirée."
+   ]
+  },
+  {
+   "type": "card",
+   "n": 2,
+   "color": "#00a67e",
+   "title": "Où manger",
+   "sub": "bonnes adresses",
+   "img": "marche-nuit",
+   "checks": [
+    "Huen Phen (€€) : Khao soi, curries Lanna, sai ua · Vieille Ville, près de Wat Phra Singh",
+    "Tong Tem Toh (€€) : Cuisine du nord · Nimman",
+    "Ristr8to (€€) : Café de spécialité · Nimman"
+   ],
+   "tip": "Les autres adresses et les hôtels sont dans le guide complet."
+  }
+ ],
+ "outro": "Chaque étape du guide complet est construite comme celle-ci, avec en plus les lieux à voir, les restaurants, les déplacements et le budget.",
+ "num": 2
+}

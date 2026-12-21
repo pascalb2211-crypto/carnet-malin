@@ -134,7 +134,7 @@
    "type": "map",
    "color": "#00897b",
    "title": "Circuit B : nature d'abord",
-   "sub": "Khao Sok, Khao Yai, Bangkok",
+   "sub": "Khao Yai, Khao Sok, Bangkok",
    "vb": [
     -20,
     296,
@@ -151,19 +151,9 @@
    },
    "pts": [
     {
-     "nom": "Khao Sok",
+     "nom": "Khao Yai",
      "j": 3,
      "n": 1,
-     "x": 128.6,
-     "y": 664.7,
-     "lx": 150,
-     "ly": 665,
-     "s": "r"
-    },
-    {
-     "nom": "Khao Yai",
-     "j": 2,
-     "n": 2,
      "x": 276.6,
      "y": 363.1,
      "lx": 298,
@@ -171,8 +161,18 @@
      "s": "r"
     },
     {
+     "nom": "Khao Sok",
+     "j": 3,
+     "n": 2,
+     "x": 128.6,
+     "y": 664.7,
+     "lx": 150,
+     "ly": 665,
+     "s": "r"
+    },
+    {
      "nom": "Bangkok",
-     "j": 4,
+     "j": 3,
      "n": 3,
      "x": 232.4,
      "y": 404.1,
@@ -184,36 +184,36 @@
    "segs": [
     {
      "a": [
-      128.6,
-      664.7
-     ],
-     "b": [
       276.6,
       363.1
+     ],
+     "b": [
+      128.6,
+      664.7
      ],
      "m": "✈"
     },
     {
      "a": [
-      276.6,
-      363.1
+      128.6,
+      664.7
      ],
      "b": [
       232.4,
       404.1
      ],
-     "m": "🚐"
+     "m": "✈"
     }
    ],
-   "tip": "Idéal si la nature compte le plus. ✈ vol · 🚐 route.",
+   "tip": "Idéal si la nature compte le plus. Bangkok est visité une seule fois, à la fin. ✈ vol · 🚐 route.",
    "n": 4,
    "checks": [
-    "11 au 14 mars : Khao Sok (3 nuits) : vol intérieur dès l'arrivée, lac, jungle, nuit en cabane flottante",
-    "14 au 16 mars : Khao Yai (2 nuits) : journée de trajet le 14 (vol vers Bangkok puis route), parc national, safari de nuit, vignobles",
-    "16 au 20 mars : Bangkok (4 nuits) : temples, Chinatown, cuisine de rue, cours de cuisine ; vol à 9 h le 20",
-    "Avantage : la vraie jungle et la faune, un séjour plus nature.",
-    "Avantage : une halte vignobles et gastronomie à Khao Yai, puis Bangkok pour finir.",
-    "À savoir : deux vols intérieurs et une journée de trajet le 14 mars, plus chargé que le circuit A.",
+    "11 au 14 mars : Khao Yai (3 nuits) : route depuis l'aéroport (environ 2 h 30), parc national, safari de nuit, vignobles",
+    "14 au 17 mars : Khao Sok (3 nuits) : le 14 est une longue journée de trajet (environ 7 à 8 h au total : route vers l'aéroport, vol vers Surat Thani, puis route), ensuite lac, jungle, nuit en cabane flottante",
+    "17 au 20 mars : Bangkok (3 nuits) : vol le 17, temples, Chinatown, cuisine de rue, cours de cuisine ; vol à 9 h le 20",
+    "Avantage : la vraie jungle et la faune, un séjour plus nature, avec Bangkok une seule fois à la fin.",
+    "Avantage : le premier jour n'est qu'une route, sans vol après la nuit en avion.",
+    "À savoir : deux vols intérieurs et une grosse journée de trajet le 14 mars ; le circuit B est plus chargé que le A.",
     "À savoir : en mars, il fait très chaud ; on privilégie les activités du matin et l'eau l'après-midi."
    ],
    "links": [

@@ -40,7 +40,7 @@
    "type": "map",
    "color": "#00897b",
    "title": "Circuit A : culture et jungle",
-   "sub": "Bangkok, Ayutthaya, Kanchanaburi",
+   "sub": "Ayutthaya, Kanchanaburi, Bangkok",
    "vb": [
     -20,
     296,
@@ -57,19 +57,9 @@
    },
    "pts": [
     {
-     "nom": "Bangkok",
-     "j": 4,
-     "n": 1,
-     "x": 232.4,
-     "y": 404.1,
-     "lx": 254,
-     "ly": 412,
-     "s": "r"
-    },
-    {
      "nom": "Ayutthaya",
      "j": 2,
-     "n": 2,
+     "n": 1,
      "x": 234.4,
      "y": 368.0,
      "lx": 240,
@@ -79,28 +69,27 @@
     {
      "nom": "Kanchanaburi",
      "j": 3,
-     "n": 3,
+     "n": 2,
      "x": 180.8,
      "y": 389.8,
      "lx": 160,
      "ly": 372,
      "s": "l"
+    },
+    {
+     "nom": "Bangkok",
+     "j": 4,
+     "n": 3,
+     "x": 232.4,
+     "y": 404.1,
+     "lx": 254,
+     "ly": 412,
+     "s": "r"
     }
    ],
    "segs": [
     {
      "a": [
-      232.4,
-      404.1
-     ],
-     "b": [
-      234.4,
-      368.0
-     ],
-     "m": "🚐"
-    },
-    {
-     "a": [
       234.4,
       368.0
      ],
@@ -122,16 +111,15 @@
      "m": "🚐"
     }
    ],
-   "tip": "Idéal pour la culture et la cuisine, avec peu de vols : tout se fait par la route. 🚐 route.",
+   "tip": "Idéal pour une arrivée en douceur, avec peu de trajets : tout se fait par la route. 🚐 route.",
    "n": 3,
    "checks": [
-    "11 au 14 mars : Bangkok (3 nuits) : arrivée à 7 h, journée douce, puis temples, Chinatown, marchés flottants, cours de cuisine",
-    "14 au 16 mars : Ayutthaya (2 nuits) : cité historique à vélo, marché de nuit",
-    "16 au 19 mars : Kanchanaburi (3 nuits) : cascades d'Erawan, rivière Kwaï, hébergement sur l'eau",
-    "19 mars : retour à Bangkok pour la dernière nuit, près de l'aéroport (vol à 9 h le 20)",
+    "11 au 13 mars : Ayutthaya (2 nuits) : trajet direct depuis l'aéroport (environ 1 h 30), cité historique à vélo, marché de nuit",
+    "13 au 16 mars : Kanchanaburi (3 nuits) : cascades d'Erawan, rivière Kwaï, hébergement sur l'eau",
+    "16 au 20 mars : Bangkok (4 nuits) : temples, Chinatown, marchés flottants, cours de cuisine, shopping ; vol à 9 h le 20",
+    "Avantage : une arrivée douce après la nuit en vol, et Bangkok pour finir, près de l'aéroport.",
     "Avantage : très peu de trajets en avion, un rythme posé pour une famille avec un ado.",
-    "Avantage : la nature de Kanchanaburi (cascades, rivière, jungle) sans plage.",
-    "À savoir : Kanchanaburi est à environ 3 h de route de Bangkok.",
+    "À savoir : Kanchanaburi est à environ 3 h de route d'Ayutthaya.",
     "À savoir : en mars, les visites sont placées tôt le matin à cause de la chaleur."
    ],
    "links": [
@@ -146,7 +134,7 @@
    "type": "map",
    "color": "#00897b",
    "title": "Circuit B : nature d'abord",
-   "sub": "Bangkok, Khao Yai, Khao Sok",
+   "sub": "Khao Sok, Khao Yai, Bangkok",
    "vb": [
     -20,
     296,
@@ -163,13 +151,13 @@
    },
    "pts": [
     {
-     "nom": "Bangkok",
-     "j": 4,
+     "nom": "Khao Sok",
+     "j": 3,
      "n": 1,
-     "x": 232.4,
-     "y": 404.1,
-     "lx": 254,
-     "ly": 418,
+     "x": 128.6,
+     "y": 664.7,
+     "lx": 150,
+     "ly": 665,
      "s": "r"
     },
     {
@@ -183,27 +171,27 @@
      "s": "r"
     },
     {
-     "nom": "Khao Sok",
-     "j": 3,
+     "nom": "Bangkok",
+     "j": 4,
      "n": 3,
-     "x": 128.6,
-     "y": 664.7,
-     "lx": 150,
-     "ly": 665,
+     "x": 232.4,
+     "y": 404.1,
+     "lx": 254,
+     "ly": 418,
      "s": "r"
     }
    ],
    "segs": [
     {
      "a": [
-      232.4,
-      404.1
+      128.6,
+      664.7
      ],
      "b": [
       276.6,
       363.1
      ],
-     "m": "🚐"
+     "m": "✈"
     },
     {
      "a": [
@@ -211,22 +199,21 @@
       363.1
      ],
      "b": [
-      128.6,
-      664.7
+      232.4,
+      404.1
      ],
-     "m": "✈"
+     "m": "🚐"
     }
    ],
    "tip": "Idéal si la nature compte le plus. ✈ vol · 🚐 route.",
    "n": 4,
    "checks": [
-    "11 au 14 mars : Bangkok (3 nuits) : arrivée à 7 h, journée douce, puis temples, Chinatown, cuisine de rue",
-    "14 au 16 mars : Khao Yai (2 nuits) : parc national, safari de nuit, vignobles",
-    "16 au 19 mars : Khao Sok (3 nuits) : lac, jungle, nuit en cabane flottante (journée de trajet le 16, vol via Bangkok)",
-    "19 mars : retour à Bangkok pour la dernière nuit (vol à 9 h le 20)",
+    "11 au 14 mars : Khao Sok (3 nuits) : vol intérieur dès l'arrivée, lac, jungle, nuit en cabane flottante",
+    "14 au 16 mars : Khao Yai (2 nuits) : journée de trajet le 14 (vol vers Bangkok puis route), parc national, safari de nuit, vignobles",
+    "16 au 20 mars : Bangkok (4 nuits) : temples, Chinatown, cuisine de rue, cours de cuisine ; vol à 9 h le 20",
     "Avantage : la vraie jungle et la faune, un séjour plus nature.",
-    "Avantage : une halte vignobles et gastronomie à Khao Yai.",
-    "À savoir : un vol intérieur en plus et une journée de trajet le 16 mars.",
+    "Avantage : une halte vignobles et gastronomie à Khao Yai, puis Bangkok pour finir.",
+    "À savoir : deux vols intérieurs et une journée de trajet le 14 mars, plus chargé que le circuit A.",
     "À savoir : en mars, il fait très chaud ; on privilégie les activités du matin et l'eau l'après-midi."
    ],
    "links": [

@@ -3,7 +3,7 @@
  "title": "Et maintenant ?",
  "subtitle": "Ton guide complet",
  "lead": "Choisis ton circuit et dis-moi ce que tu veux ajuster",
- "cover": "preparation-passeport",
+ "cover": "aeroport-avion-blanc",
  "blocks": [
   {
    "type": "card",
@@ -11,7 +11,7 @@
    "color": "#e91e8c",
    "title": "Ton guide complet",
    "sub": "Formule Complet · 79 €",
-   "img": "hebergement-piscine",
+   "img": "cascade",
    "checks": [
     "Une page détaillée pour chacune des étapes de la proposition que tu choisis : à voir, où dormir, où manger, se déplacer, budget.",
     "Les hôtels sélectionnés avec les boutons Booking, Agoda et Trip.com pour comparer les offres du moment.",
@@ -30,7 +30,7 @@
    "color": "#25a244",
    "title": "Une question ?",
    "sub": "écris-moi directement",
-   "img": "preparation-passeport",
+   "img": "marche-flottant",
    "checks": [
     "Écris-moi par e-mail ou sur WhatsApp : je réponds en général sous 24 h en semaine.",
     "Pour me retrouver facilement, enregistre le numéro +262 692 36 83 67 dans tes contacts sous le nom « Thaï Malin »."
@@ -52,7 +52,7 @@
    "color": "#00a67e",
    "title": "Ton choix",
    "sub": "pour finaliser ton guide",
-   "img": "preparation-passeport",
+   "img": "temple-jour",
    "endpoint": "https://formspree.io/f/xeeylnzw",
    "btn": "Envoyer",
    "ok": "Merci ! Je reviens vers toi très vite par e-mail.",
@@ -89,7 +89,7 @@
     },
     {
      "k": "envies",
-     "label": "Tes envies, l'âge des voyageurs, ton budget",
+     "label": "Tes envies, le budget (vols inclus ou non) et ce qui plairait à ton ado",
      "t": "textarea",
      "ph": "Ce que chacun aimerait faire"
     },
@@ -106,7 +106,7 @@
    "color": "#d35400",
    "title": "Réserver tes vacances",
    "sub": "Thaï Malin Résa",
-   "img": "baie-bateaux",
+   "img": "tuktuk-bangkok",
    "checks": [
     "Vols, hôtels et activités : compare les offres du moment au même endroit.",
     "Vérifie tes dates et la proposition choisie avant de réserver.",

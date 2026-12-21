@@ -11,12 +11,12 @@
    "color": "#7b5cff",
    "title": "Comment ça marche ?",
    "sub": "ton aperçu en 5 gestes",
-   "img": "preparation-passeport",
+   "img": "cuisine-cours",
    "checks": [
     "Touche chaque carte pour l'ouvrir : le parcours sur la carte, les jours par étape, les avantages et les points à savoir.",
     "Compare les deux circuits en pensant à ta famille : le rythme, les trajets, ce que chacun aimera.",
-    "Appuie sur « Je choisis cette proposition », tout en bas de la carte qui te plaît.",
-    "Remplis le formulaire à la page 3 : ta ville de départ, tes dates et tes envies. Un ajustement est inclus.",
+    "Appuie sur « Je choisis ce circuit », tout en bas de la carte qui te plaît.",
+    "Remplis le formulaire à la page 3 : ton choix, tes envies et ton budget. Un ajustement est inclus.",
     "Une question ? Touche « Contact » dans la barre du bas, ou réponds à mon e-mail."
    ],
    "tip": "Plus tu me donnes de détails, plus la proposition te ressemblera."
@@ -31,7 +31,7 @@
    "checks": [
     "Vols déjà réservés depuis Saint-Denis de La Réunion : arrivée à Bangkok à 7 h, retour le 20 mars à 9 h.",
     "Voyageurs : 2 adultes et un adolescent de 15 ans.",
-    "Vos envies : culture, gastronomie et nature, sans plage.",
+    "Tes envies : culture, gastronomie et nature, sans plage.",
     "Hébergements de qualité, pas forcément des hôtels : maisons d'hôtes, éco-lodges, maisons flottantes.",
     "Deux circuits ci-dessous : touche chaque carte pour la lire, compare, puis appuie sur « Je choisis ce circuit »."
    ]
@@ -111,7 +111,7 @@
      "m": "🚐"
     }
    ],
-   "tip": "Idéal pour une arrivée en douceur, avec peu de trajets : tout se fait par la route. 🚐 route.",
+   "tip": "Idéal pour une arrivée en douceur et un rythme posé : tout se fait par la route. 🚐",
    "n": 3,
    "checks": [
     "11 au 13 mars : Ayutthaya (2 nuits) : trajet direct depuis l'aéroport (environ 1 h 30), cité historique à vélo, marché de nuit",
@@ -231,26 +231,25 @@
    "sub": "le nord en mars : saison des feux",
    "img": "cascade",
    "checks": [
-    "De février à avril, la fumée des feux agricoles et des feux de forêt peut couvrir le nord. Mars est le pire mois.",
-    "Selon une analyse sur dix ans, environ 9 jours sur 10 de mars dépassent la limite thaïlandaise de particules fines à Chiang Mai.",
-    "En mars 2026, Chiang Mai est plusieurs fois montée à la première place mondiale de la pollution de l'air, avec un indice de 233 le 30 mars.",
-    "Ça varie d'une année à l'autre, et on ne peut pas le savoir à l'avance : voilà pourquoi je préfère ne pas vous y envoyer en famille.",
-    "Le nord est magnifique de novembre à janvier : c'est la meilleure période pour le visiter, si un autre voyage vous tente."
+    "De février à avril, la fumée des feux agricoles et des feux de forêt peut couvrir le nord de la Thaïlande. Mars est le pire mois.",
+    "Selon une analyse sur dix ans, près de 9 jours sur 10 de mars dépassent la limite thaïlandaise de particules fines à Chiang Mai.",
+    "Le 30 mars 2026, Chiang Mai a été la ville la plus polluée du monde, avec un indice de qualité de l'air de 233.",
+    "Ça varie d'une année à l'autre et ça ne se prévoit pas : c'est pourquoi je préfère ne pas t'y envoyer en famille en mars.",
+    "Le nord est magnifique de novembre à janvier, la meilleure période pour le visiter si un autre voyage te tente."
    ],
-   "tip": "Si le nord vous tient vraiment à cœur, dites-le-moi : on en discute ensemble avant de décider.",
+   "tip": "Si le nord te tient vraiment à cœur, dis-le-moi : on en discute avant de décider.",
    "n": 5
   },
   {
    "title": "En mars : bon à savoir",
-   "sub": "chaleur et air du nord",
+   "sub": "chaleur et conseils pratiques",
    "img": "marche-flottant",
    "checks": [
     "Mars est chaud et sec : souvent plus de 33 °C. Visites tôt le matin, pause l'après-midi.",
-    "Le nord est écarté en mars : voir la carte « Pourquoi pas Chiang Mai ? ».",
-    "Dans les temples : épaules et genoux couverts. Prévoyez chapeau, eau et crème solaire.",
-    "Le 20 mars, votre vol part à 9 h : la dernière nuit se passe à Bangkok."
+    "Dans les temples : épaules et genoux couverts. Prévois chapeau, eau et crème solaire.",
+    "Le 20 mars, ton vol part à 9 h : la dernière nuit se passe à Bangkok.",
+    "Pour le détail jour par jour, je place les activités selon la chaleur dans le guide complet."
    ],
-   "tip": "Je place les activités selon la chaleur dans le guide complet.",
    "type": "card",
    "n": 6,
    "color": "#fb8c00"
@@ -261,11 +260,11 @@
    "color": "#00a67e",
    "title": "Budget indicatif",
    "sub": "selon ton enveloppe",
-   "img": "hebergement-piscine",
+   "img": "marche-nuit",
    "checks": [
-    "Ton enveloppe : jusqu'à 1 500 à 2 000 € par personne.",
+    "Ton enveloppe : 1 500 à 2 000 € maximum par personne.",
     "Les vols étant déjà réservés, on peut viser des hébergements de qualité et de belles expériences.",
-    "Le guide complet détaille un budget jour par jour. Tous les prix sont indicatifs."
+    "Le guide complet détaille un budget jour par jour."
    ],
    "tip": "À me confirmer : cette enveloppe comprend-elle les vols ?"
   },
@@ -274,7 +273,7 @@
    "color": "#d35400",
    "title": "Réserver tes vacances",
    "sub": "Thaï Malin Résa",
-   "img": "baie-bateaux",
+   "img": "tuktuk-bangkok",
    "checks": [
     "Vols, hôtels et activités : compare les offres du moment au même endroit.",
     "Vérifie tes dates et la proposition choisie avant de réserver.",

@@ -1,9 +1,9 @@
 {
  "id": "exemple-etape",
- "title": "Exemple d'étape : Chiang Mai",
+ "title": "Exemple d'étape : Bangkok",
  "subtitle": "Un avant-goût du guide complet",
  "lead": "Ce que tu trouveras pour chaque étape",
- "cover": "temple-jour",
+ "cover": "bangkok-coucher",
  "blocks": [
   {
    "type": "card",
@@ -11,12 +11,12 @@
    "color": "#e91e8c",
    "title": "Où te poser",
    "sub": "les quartiers à connaître",
-   "img": "temple-jour",
+   "img": "bangkok-coucher",
    "checks": [
-    "Vieille Ville (Old City) : Cœur historique entouré de remparts et de douves, dizaines de temples bouddhistes.",
-    "Nimman (Nimmanhaemin) : Quartier branché prisé des digital nomades, cafés de spécialité et boutiques design.",
-    "Night Bazaar (Chang Klan) : Marché nocturne permanent et rue commerçante animée, artisanat et souvenirs.",
-    "Riverside (bord de la rivière Ping) : Bars et restaurants en bord de rivière, ambiance décontractée en soirée."
+    "Rattanakosin : Le cœur historique de Bangkok — île artificielle creusée en 1782 par Rama Ier pour reproduire la configuration défensive de l'ancienne capitale…",
+    "Siam : Le centre commercial et estudiantin le plus dense de Bangkok, sur des terrains largement détenus par l'université Chulalongkorn.",
+    "Sukhumvit : La plus longue avenue de Thaïlande (400 km jusqu'au Cambodge sur le papier), mais dans l'imaginaire collectif limitée à ses quelques kilomètres les…",
+    "Chinatown : Un des plus grands quartiers chinois du monde, installé ici dès 1782 quand Rama Ier a déplacé la communauté déjà présente pour libérer l'emplacement…"
    ]
   },
   {
@@ -27,11 +27,11 @@
    "sub": "bonnes adresses",
    "img": "marche-nuit",
    "checks": [
-    "Huen Phen (€€) : Khao soi, curries Lanna, sai ua · Vieille Ville, près de Wat Phra Singh",
-    "Tong Tem Toh (€€) : Cuisine du nord · Nimman",
-    "Ristr8to (€€) : Café de spécialité · Nimman"
+    "Jay Fai (€€€) : Omelette au crabe · MRT Sam Yot",
+    "Cabbages & Condoms (€€) : Cuisine thaïe · Sukhumvit 12",
+    "Sky Bar (€€€) : Cocktails · Charoen Krung"
    ],
-   "tip": "Les autres adresses et les hôtels sont dans le guide complet."
+   "tip": "Les autres adresses, les hébergements de charme et le budget sont dans le guide complet."
   }
  ],
  "outro": "Chaque étape du guide complet est construite comme celle-ci, avec en plus les lieux à voir, les restaurants, les déplacements et le budget.",

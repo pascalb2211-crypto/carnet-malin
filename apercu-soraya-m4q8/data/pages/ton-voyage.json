@@ -7,7 +7,22 @@
  "blocks": [
   {
    "type": "card",
-   "n": 1,
+   "color": "#d35400",
+   "title": "Un petit mot de Pascal",
+   "sub": "Aperçu mis à jour pour vous quatre. Je te réponds très bientôt !",
+   "img": "cascade",
+   "checks": [
+    "Ton aperçu est mis à jour pour 4 voyageurs, du 8 au 17 juillet.",
+    "Je te réponds en détail très bientôt, avec quelques questions pour finaliser.",
+    "Rien à faire de ton côté d'ici là : prends ton temps pour regarder les circuits.",
+    "Bonnes fêtes de fin d'année à toute la famille ! 🎄"
+   ],
+   "tip": "Pascal, Thaï Malin",
+   "n": 1
+  },
+  {
+   "type": "card",
+   "n": 2,
    "color": "#7b5cff",
    "title": "Comment ça marche ?",
    "sub": "ton aperçu en 5 gestes",
@@ -23,7 +38,7 @@
   },
   {
    "type": "card",
-   "n": 2,
+   "n": 3,
    "color": "#e91e8c",
    "title": "Ton voyage en un coup d'œil",
    "sub": "du 8 au 17 juillet 2027 · 4 voyageurs",
@@ -112,7 +127,7 @@
     }
    ],
    "tip": "Idéal pour une arrivée en douceur et un rythme posé : tout se fait par la route. 🚐",
-   "n": 3,
+   "n": 4,
    "checks": [
     "8 au 10 juillet : Ayutthaya (2 nuits) : trajet direct depuis l'aéroport (environ 1 h 30), cité historique à vélo le matin, marché de nuit",
     "10 au 13 juillet : Kanchanaburi (3 nuits) : cascades d'Erawan à plein débit, rivière Kwaï, hébergement sur l'eau",
@@ -206,7 +221,7 @@
     }
    ],
    "tip": "Pour les amoureux de nature, à choisir en connaissance de la saison des pluies. ✈ vol · 🚐 route.",
-   "n": 4,
+   "n": 5,
    "checks": [
     "8 au 11 juillet : Khao Yai (3 nuits) : route depuis l'aéroport (environ 2 h 30), cascades à plein débit, vignobles, marches dans le parc",
     "11 au 14 juillet : Khao Sok (3 nuits) : le 11 est une longue journée de trajet (environ 7 à 8 h au total : route vers l'aéroport, vol vers Surat Thani, puis route), ensuite lac, jungle, nuit en cabane flottante",
@@ -316,7 +331,7 @@
     "À savoir : le premier jour est chargé : vol immédiatement après l'arrivée à 7 h.",
     "À savoir : le nord est plus arrosé : environ 18 jours de pluie en juillet, souvent sous forme d'averses ; je place les sorties nature le matin."
    ],
-   "n": 5
+   "n": 6
   },
   {
    "type": "map",
@@ -410,7 +425,7 @@
     "À savoir : Bangkok passe à 2 nuits, et la nuit en train est plus courte qu'en lit.",
     "À savoir : les horaires du train sont à confirmer pour juillet 2027."
    ],
-   "n": 6
+   "n": 7
   },
   {
    "title": "En juillet : la saison verte",
@@ -425,13 +440,13 @@
     "Le 17 juillet, ton vol part à 9 h : la dernière nuit se passe à Bangkok."
    ],
    "type": "card",
-   "n": 7,
+   "n": 8,
    "color": "#fb8c00",
    "tip": "La pluie est rarement une journée perdue : elle tombe souvent l'après-midi."
   },
   {
    "type": "card",
-   "n": 8,
+   "n": 9,
    "color": "#00a67e",
    "title": "Budget indicatif",
    "sub": "selon ton enveloppe",
@@ -460,7 +475,7 @@
      "u": "https://thaimalin-guides-prives.hidden-forest-5a66.workers.dev/resa/vite/?utm_source=apercu-sur-mesure"
     }
    ],
-   "n": 9
+   "n": 10
   }
  ],
  "outro": "Touche chaque carte pour la lire. La page suivante montre un exemple d'étape.",

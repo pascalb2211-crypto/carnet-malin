@@ -22,7 +22,7 @@
     "Le Pass 1 mois du Guide Premium offert, à la date de ton choix.",
     "Livraison sous 3 jours après paiement."
    ],
-   "tip": "Formule Complet à 79 € pour un voyage à 3 étapes. Rien n'est à payer avant que tu aies choisi ton circuit."
+   "tip": "Formule Complet à 79 € pour un voyage de 2 à 3 étapes. Rien n'est à payer avant que tu aies choisi ton circuit."
   },
   {
    "type": "card",
@@ -57,7 +57,7 @@
    "btn": "Envoyer",
    "ok": "Merci ! Je reviens vers toi très vite par e-mail.",
    "hidden": {
-    "ref": "soraya-mars-2027",
+    "ref": "soraya-juillet-2027",
     "_subject": "Aperçu sur mesure : réponse du voyageur"
    },
    "fields": [
@@ -75,7 +75,8 @@
      "opts": [
       "Circuit A : culture et jungle",
       "Circuit B : nature d'abord",
-      "Je veux ajuster ou mélanger les deux"
+      "Circuit C : le nord vert",
+      "Je veux ajuster ou mélanger les circuits"
      ]
     },
     {
